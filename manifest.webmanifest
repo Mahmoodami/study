@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "CNS Study · بنك أسئلة",
+  "short_name": "CNS Study",
+  "description": "مكتبة أسئلة CNS، وجلسات دراسة، وحفظ تقدمك على جهازك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7fa",
+  "theme_color": "#071b2f",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

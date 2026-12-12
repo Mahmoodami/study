@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071b2f" />
+    <meta name="description" content="مكتبة CNS للدراسة: بنك أسئلة، اختبارات تدريبية، مراجعة الإجابات، وحفظ تقدمك محليًا." />
+    <meta name="color-scheme" content="light dark" />
+    <style>:root { background: #f3f7fa; color-scheme: light; } :root[data-theme="dark"] { background: #0b1423; color-scheme: dark; }</style>
+    <script>
+      (() => {
+        let preference = 'system';
+        try {
+          const saved = localStorage.getItem('cns-study-theme');
+          if (saved === 'light' || saved === 'dark') preference = saved;
+        } catch {}
+        const theme = preference === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : preference;
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <title>CNS Study · بنك أسئلة</title>
+    <script type="module" crossorigin src="./assets/index-Dz7ayxFv.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C95ZyRVW.css">
+  </head>
+  <body><div id="root"></div></body>
+</html>
